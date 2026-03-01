@@ -1,0 +1,22 @@
+[
+  {
+    "name": "local-health-heartbeat",
+    "schedule": "*/30 * * * *",
+    "type": "command",
+    "command": "echo \"local automation alive\"",
+    "enabled": true
+  },
+  {
+    "name": "local-repo-daily-check",
+    "schedule": "30 2 * * *",
+    "type": "local_repo",
+    "repo_path": "C:/Users/jamel/Videos/thepopebot-main",
+    "branch_prefix": "ai/local-daily",
+    "work_command": "npm run build",
+    "test_command": "npm test",
+    "commit_message": "chore: daily local automation check",
+    "push": false,
+    "open_pr": false,
+    "enabled": false
+  }
+]
