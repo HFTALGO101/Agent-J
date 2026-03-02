@@ -1,0 +1,4 @@
+{
+  "title": "Task: Open YouTube in a headless browser, navigate to the",
+  "job": "Task: Open YouTube in a headless browser, navigate to the homepage, and take a screenshot.\n\nSteps:\n1. Launch a headless Chrome browser in the Docker container.\n2. Navigate to `https://www.youtube.com`.\n3. Wait for the page to fully load (ensure the DOM is ready and critical elements like the search bar are visible).\n4. Take a screenshot of the visible viewport and save it as `screenshots/youtube_homepage.png`.\n5. Commit the screenshot to the repository.\n\nNotes:\n- Ensure the Docker container has the necessary dependencies (e.g., `puppeteer` or `playwright`) installed.\n- If the `screenshots/` directory does not exist, create it before saving the screenshot.\n- Handle potential errors (e.g., network issues, page load failures) gracefully and log them."
+}
